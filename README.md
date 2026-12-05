@@ -45,6 +45,9 @@ Agent Output – Sessions 2 and 3 (Adventure Seeker and Beach Holiday)
 ●	For the beach-holiday family, the agent alternates between Goa and the Andaman Islands to fill all 7 requested days, and the total estimated cost is calculated automatically for each plan.
 <img width="620" height="532" alt="image" src="https://github.com/user-attachments/assets/d0d7a414-912d-4768-8b4f-933a1037a4c6" />
 Fig 2: Console output for the adventure-seeker and beach-holiday profiles, each with a complete itinerary and total cost.
+
+<img width="1662" height="939" alt="image" src="https://github.com/user-attachments/assets/d59853dd-1012-4977-9f26-a5a1ae6dfef2" />
+
 ## Conclusion
 Thus, a simple goal-based AI Tourist Agent for India was successfully designed, implemented and tested using Python. The agent follows the classic Perceive → Reason → Plan → Act cycle: it perceives a tourist's goal (interest, duration and budget), reasons over a knowledge base of Indian destinations to find matching options, plans a day-wise itinerary, and acts by presenting a complete, costed trip recommendation. This experiment demonstrates the core building blocks of autonomous agents — environment knowledge, perception, reasoning/planning and action — on which more advanced AI agents (using machine learning, real-time APIs and large language models) are built.
 
